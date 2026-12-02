@@ -18,6 +18,8 @@ public class ConsumerRevision {
 		
 		//inte.accept(3);
 		
+		
+		
            Consumer<String> res =  str1.andThen(str);
            
            
